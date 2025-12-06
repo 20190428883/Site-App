@@ -1,0 +1,70 @@
+@charset "UTF-8";
+
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+html, body{
+    height: 100vh;
+    width: 100vw;
+    background-color: black;
+}
+body{
+    background: url('../Projeto007/__MACOSX/pacote-d013/imagens/');
+    background-size: cover; 
+    background-attachment: fixed;
+}
+
+main{
+    height: 100vh;
+    position: relative;
+    background: url(__MACOSX/pacote-d013/imagens/img_mar.jpeg) no-repeat;
+    background-size: 1580px;
+    
+}
+#telefone{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    height: 600px;
+    width: 430px;
+    background:  url('../Projeto007/__MACOSX/pacote-d013/IphonePrinci.jpg') no-repeat;
+    background-size: 300px;
+    background-position: center;
+}
+iframe#tela{
+    position: relative;
+    top: 95px;
+    left: 105px;
+    width: 210px;
+    height: 368px;
+    background: url(__MACOSX/pacote-d013/imagens/menu_Iphone.jpeg) no-repeat;
+    background-size: 207px;
+}
+
+#redes_sociais {
+    padding-top: 18px;
+}
+
+section#redes_sociais a img{
+    width: 30px;
+    height: 50px;
+    margin-left: 10px;
+    margin-top: 15px;
+    border-radius: 50%;
+    box-shadow: 2px 2px 5px black;
+    box-sizing: border-box;
+
+}
+
+section#redes_sociais img:hover{
+    border: 2px solid white;
+    transform: translate(-3px, -3px);
+    box-shadow: 5px 5px 10px black;
+    transition: transform .3s, border 1s;
+
+}
